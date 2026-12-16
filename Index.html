@@ -1,0 +1,16 @@
+document.getElementById("result").innerText="You said: "+question;
+  speak(language==="hi-IN"
+   ?"आपने कहा: "+question
+   :"You said: "+question);
+ };
+ recognition.onerror=function(){
+  document.getElementById("result").innerText="Please try speaking again.";
+ };
+ recognition.start();
+}
+</script>
+
+</body>
+</html>
+
+HTML
